@@ -58,7 +58,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.13.0",
     "eslint-plugin-import-x": "^4.17.1",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "mongodb-memory-server": "^10.2.3",
     "nodemon": "3.1.14",
     "supertest": "^7.1.4",
